@@ -1,4 +1,4 @@
-# Image Captioning (CS60010 Spring 2024)
+# Image Captioning 
 
 
 # CNN + LSTM Architecture
